@@ -3,6 +3,16 @@
 
 A local-only iOS habit tracker built with SwiftUI and SwiftData.
 
+## Screenshots
+
+| Login | Home | Progress |
+|:---:|:---:|:---:|
+| <img src="screenshots/login.png" alt="Login screen" width="220"> | <img src="screenshots/home.png" alt="Home screen with today's habits" width="220"> | <img src="screenshots/progress.png" alt="Progress screen with 7-day streaks and chart" width="220"> |
+
+| Add habit | Focus timer |
+|:---:|:---:|
+| <img src="screenshots/add.png" alt="Add habit screen" width="220"> | <img src="screenshots/focus.png" alt="Focus timer screen" width="220"> |
+
 ## Features
 
 - Add habits with a goal amount and unit (hours, minutes, or times)
